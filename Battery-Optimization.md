@@ -1,5 +1,6 @@
 In some cases, the phone’s operating system may stop the app from running, e.g. due to extreme battery saving or low battery. To prevent this, we recommend to ask the user to adjust the phone's battery settings. This will ensure the app runs smoothly in the background without interruption, while still consuming very little battery power. 
 
+Notification sample: [Battery Optimization](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3419&t=9zsP6hjCFYUHEFlx-0)
 
 # Manufacturer-specific user instruction for battery optimization in the phone's battery settings:
 
