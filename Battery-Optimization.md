@@ -44,6 +44,7 @@ In the next screen after clicking "Continue":
 - In the next screen select "Unrestricted".
 - Done!
 
+---
 
 ### Why does it sometimes show high battery consumption in the phone settings?
 In exceptional situations, it may happen that the battery consumption in the phone settings is temporarily displayed mistakenly higher than it actually is. The reason for this is that the operating system attributes inexplicable energy consumption, e.g., in the event of battery problems, to those apps that are running in the background.
