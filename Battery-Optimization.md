@@ -2,9 +2,9 @@ In some cases, the phone’s operating system may stop the app from running, e.g
 
 Notification sample: [Battery Optimization](https://www.figma.com/design/AdTt3CvmH3UyyPEcKhjzor/UI-samples_SDK-Clients-and-Partners?node-id=5003-3419&t=9zsP6hjCFYUHEFlx-0)
 
-## Manufacturer-specific user instruction for battery optimization in the phone's battery settings:
+### Manufacturer-specific user instruction for battery optimization in the phone's battery settings:
 
-### Huawei
+#### Huawei
 
 In the next screen after clicking "Continue":
 
@@ -15,7 +15,7 @@ In the next screen after clicking "Continue":
 - Done!
 
 
-### Samsung
+#### Samsung
 
 In the next screen after clicking "Continue":
 
@@ -24,7 +24,7 @@ In the next screen after clicking "Continue":
 - Done!
 
 
-### OPPO & OnePlus
+#### OPPO & OnePlus
 
 In the next screen after clicking "Continue":
 
@@ -35,7 +35,7 @@ b) "Allow auto launch"
 - Done!
 
 
-### Xiaomi
+#### Xiaomi
 
 In the next screen after clicking "Continue":
 
@@ -45,5 +45,5 @@ In the next screen after clicking "Continue":
 - Done!
 
 
-## Why does it sometimes show high battery consumption in the phone settings?
+### Why does it sometimes show high battery consumption in the phone settings?
 In exceptional situations, it may happen that the battery consumption in the phone settings is temporarily displayed mistakenly higher than it actually is. The reason for this is that the operating system attributes inexplicable energy consumption, e.g., in the event of battery problems, to those apps that are running in the background.
