@@ -1,4 +1,4 @@
-**Welcome to the quantactions-android-sdk wiki!**
+**Welcome to the Quantactions Android SDK Wiki!**
 
 Android-specific questions are covered here, while all general topics are addressed in our [Flutter Plugin Wiki](https://github.com/QuantActions/quantactions-flutter-plugin/wiki).
 <br>
